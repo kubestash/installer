@@ -15,4 +15,4 @@ spec:
   kubestash-catalog:
     enabled: true
   kubestash-metrics:
-    enabled: true
+    enabled: false

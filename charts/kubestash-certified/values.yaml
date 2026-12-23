@@ -56,7 +56,8 @@ kubestash-operator:
 kubestash-catalog:
   enabled: true
 kubestash-metrics:
-  enabled: true
+  # If enabled, installs the kubestash-metrics chart
+  enabled: false
 ace-user-roles:
   # If enabled, installs the ace-user-roles chart
   enabled: true
