@@ -24,7 +24,7 @@ metadata:
               "enabled": true
             },
             "kubestash-metrics": {
-              "enabled": true
+              "enabled": false
             },
             "kubestash-operator": {
               "enabled": true
