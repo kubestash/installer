@@ -28,6 +28,11 @@ rules:
   - "*"
   verbs: ["get", "list", "create"]
 - apiGroups:
+  - apps.k8s.appscode.com
+  resources:
+  - sidekicks
+  verbs: ["get"]
+- apiGroups:
   - ""
   resources:
   - configmaps
