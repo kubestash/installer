@@ -10,9 +10,55 @@ spec:
     imagePullSecrets: []
     networkPolicy:
       enabled: false
+    skipCleaner: false
   kubestash-operator:
     enabled: true
+    cleaner:
+      registry: appscode
+      repository: kubectl-nonroot
+      skip: false
+      tag: "1.34"
+    imagePullPolicy: IfNotPresent
+    monitoring:
+      agent: none
+      serviceMonitor: {}
+    operator:
+      registry: kubestash
+      repository: kubestash
+      tag: ""
+    registryFQDN: ghcr.io
+    replicaCount: 1
+    security:
+      apparmor: {}
+      seccomp: {}
+    serviceAccount:
+      create: true
   kubestash-catalog:
     enabled: true
+    kubedump:
+      backup:
+        includeDependants: false
+        labelSelector: ""
+        sanitize: true
+      enabled: true
+    kubevirt:
+      enabled: true
+    manifest:
+      enabled: true
+    pvc:
+      enabled: true
+    vault:
+      enabled: true
+    volumesnapshot:
+      enabled: true
+    waitTimeout: 300
+    workload:
+      enabled: true
   kubestash-metrics:
     enabled: false
+  imagePullPolicy: IfNotPresent
+  registryFQDN: ghcr.io
+  tester:
+    registry: appscode
+    repository: kubectl-nonroot
+    tag: "1.34"
