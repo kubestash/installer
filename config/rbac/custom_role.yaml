@@ -176,7 +176,18 @@ rules:
   - certificates
   verbs:
   - create
+  - delete
   - get
+  - patch
+- apiGroups:
+  - cert-manager.io
+  resources:
+  - issuers
+  verbs:
+  - create
+  - delete
+  - get
+  - patch
 - apiGroups:
   - cluster.open-cluster-management.io
   resourceNames:
@@ -407,6 +418,15 @@ rules:
   - patch
   - update
   - watch
+- apiGroups:
+  - security.openshift.io
+  resources:
+  - securitycontextconstraints
+  verbs:
+  - create
+  - delete
+  - get
+  - patch
 - apiGroups:
   - snapshot.kubevirt.io
   resources:

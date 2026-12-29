@@ -58,5 +58,25 @@ rules:
   - "apps"
   resources:
   - "deployments"
+# Objects the chart renders that none of its own roles grant access to
+- verbs:
+  - "create"
+  - "delete"
+  - "get"
+  - "patch"
+  apiGroups:
+  - "cert-manager.io"
+  resources:
+  - "certificates"
+  - "issuers"
+- verbs:
+  - "create"
+  - "delete"
+  - "get"
+  - "patch"
+  apiGroups:
+  - "security.openshift.io"
+  resources:
+  - "securitycontextconstraints"
 
 # +kubebuilder:scaffold:rules
